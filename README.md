@@ -1,61 +1,47 @@
 # Bhupendra Sharma
 
-> *AI Automation Engineer building systems that remove repetitive work and make complex workflows run autonomously.*
+> *I build agentic AI systems and the infrastructure that keeps them running.*
 
 ---
 
 ## What I do
 
-I design and build AI-powered automation pipelines that turn manual, error-prone workflows into reliable systems.
+I build systems where AI agents do real work — tool-calling, memory, multi-provider orchestration — and the pipelines and infrastructure underneath that make them dependable.
 
-My focus is straightforward: **reduce human intervention, increase throughput, and preserve output quality at scale.**
+What pulls me in is reliability: how agents fail, and what it takes to make them work in the real world rather than in a demo.
 
-I work across speech, subtitles, media workflows, LLM-driven correction systems, and production automation — with an emphasis on building end-to-end pipelines rather than isolated scripts.
-
-Currently, I am building production-grade automation systems for **iGOT Karmayogi**, a national government learning platform, where Hindi and Hinglish video workflows need to operate accurately and at scale.
+I work across agent architectures, MCP servers, LLM-driven media pipelines, and production automation — with an emphasis on end-to-end systems rather than isolated scripts.
 
 ---
 
 ## How I build
 
-I do not start with code. I start with system design.
+I don't start with code. I start with system design.
 
-Before implementation, I map the moving parts, understand the limits of each component, and design around how they behave under real production load.
+Before implementation, I map the moving parts, understand the limits of each component, and design around how they behave under real production load — provider outages, malformed inputs, retries, concurrency.
 
-That approach helps me build systems that are not only functional, but maintainable, scalable, and predictable when the pressure is real.
-
----
-
-## What I care about
-
-I care about practical automation that creates measurable value.
-
-Not automation for novelty.
-Not AI for presentation.
-But systems that save time, reduce operational friction, and make difficult workflows repeatable.
-
-I am especially interested in bringing intelligent automation into domains where high-quality execution is still heavily manual.
+That's why my projects ship with schema-validated stages, fault-tolerant batch execution, and bounded API concurrency rather than happy-path glue code.
 
 ---
 
 ## Selected Projects
 
-- [AE-MCP](https://github.com/bittu101200/AE-MCP) — A model-agnostic After Effects MCP server for automation inside AE workflows, designed to remove manual intervention from rendering and compositing pipelines.
+- [AI Launcher](https://github.com/BhupendraSharma-eng/AI-Launcher) — An Android launcher where an AI agent lives at the command line: 30+ autonomous tools, persistent cross-session memory, history compaction, and multi-provider LLM orchestration (Claude, Gemini, OpenAI, Ollama). Not a chatbot wrapper — an OS shell with a brain.
 
-- [Hinglish Subtitle Pipeline](https://github.com/bittu101200/hinglish-subtitle-pipeline) — An automated subtitle pipeline built for code-mixed Hindi-English audio using Whisper, Gemini-based correction, and ASS/SRT generation.
+- [AE-MCP](https://github.com/BhupendraSharma-eng/AE-MCP) — A model-agnostic Model Context Protocol server exposing 90+ tools for After Effects automation, separating agent reasoning from application execution.
 
-- [Hindi Video Module Analyzer](https://github.com/bittu101200/hindi-video-module-analyzer) — An AI-powered educational video analysis system for module detection, visual cue generation, and voiceover creation using Deepgram, Gemini, and ElevenLabs.
+- [Hinglish Subtitle Pipeline](https://github.com/BhupendraSharma-eng/hinglish-subtitle-pipeline) — A fault-tolerant subtitle pipeline for code-mixed Hindi-English audio: ASR, Gemini-based semantic correction, idempotent retries, and staged batch execution.
 
----
-
-## Working Style
-
-I like systems that are clear, composable, and resilient.
-
-The best engineering, to me, is when complexity is handled in the design so the workflow feels simple in execution.
-
-That is the standard I try to build toward in every project.
+- [Hindi Video Module Analyzer](https://github.com/BhupendraSharma-eng/hindi-video-module-analyzer) — An AI-powered educational video analysis system for module detection, visual cue generation, and voiceover creation using Deepgram, Gemini, and ElevenLabs.
 
 ---
 
-*Based in Bhopal, India. Focused on AI automation, media pipelines, and systems that scale.*
+## Under the abstraction
+
+I'm a systems person at heart. I run a Proxmox homelab with VFIO GPU passthrough, maintain a [Hackintosh EFI config](https://github.com/BhupendraSharma-eng/EFI-OpenCore-Macmini7-1), and live in the terminal.
+
+Currently going deeper into **Kubernetes, Go, and GPU infrastructure** — the layer where AI systems meet real hardware.
+
+---
+
+*Based in Bhopal, India · BCA (AI specialization), class of 2028 · Open to roles in agentic AI, AI infrastructure, and platform engineering.*
