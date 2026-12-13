@@ -8,9 +8,10 @@
 
 I build systems where AI agents do real work — tool-calling, memory, multi-provider orchestration — and the pipelines and infra underneath that make them dependable.
 
-Right now that's two flagships:
+Right now that's:
 - **morphy** — an Android home screen with no icon grid. You say what you want, an AI agent does it, drawing native UI when it needs to show you something.
 - **scout ROM bring-up** — LineageOS for Motorola Edge 60 Fusion (scout), from device tree to bootable build.
+- **Scout Drop** — AirDrop that actually lives in the OS: system app + daemon + AWDL Wi-Fi driver, phone-to-iPhone.
 
 What pulls me in is reliability: how agents fail, how ROMs fail to boot, and what it takes to make them work in the real world, not just in a demo.
 
@@ -29,10 +30,15 @@ LineageOS 23.2 / 24.0 (Android 16/17) bring-up for Motorola Edge 60 Fusion (`sco
 - Device tree, vendor blobs, kernel workflow, local manifests, patch series, build scripts, install guide
 - Org: [motorola-scout](https://github.com/motorola-scout) — device + kernel + proprietary vendor + frameworks/base + Launcher3 forks
 
-### 3. [AE-MCP](https://github.com/BhupendraSharma-eng/AE-MCP) — After Effects, minus the clicking
+### 3. [Scout Drop](https://github.com/motorola-scout/android_packages_apps_ScoutDrop) — AirDrop on Android, built into the OS
+Ground-up AirDrop-compatible stack integrated deep into the scout ROM — not a sideloaded app, a platform feature.
+- System app (`android_packages_apps_ScoutDrop`, Java, `system_ext` priv-app) + native daemon (`scoutdropd` in [owly](https://github.com/motorola-scout/owly) fork) + AWDL-enabled MediaTek gen4m Wi-Fi driver (`android_kernel_modules_wlan_core_gen4m`) + frameworks/base + av integration
+- Talks Apple's AWDL / AirDrop flow phone-to-iPhone, staged from daemon to UI over a socket protocol
+
+### 4. [AE-MCP](https://github.com/BhupendraSharma-eng/AE-MCP) — After Effects, minus the clicking
 A model-agnostic Model Context Protocol server exposing 90+ tools for After Effects automation, separating agent reasoning from application execution.
 
-### 4. [Hinglish Subtitle Pipeline](https://github.com/BhupendraSharma-eng/hinglish-subtitle-pipeline) — code-mixed audio to karaoke subs
+### 5. [Hinglish Subtitle Pipeline](https://github.com/BhupendraSharma-eng/hinglish-subtitle-pipeline) — code-mixed audio to karaoke subs
 Fault-tolerant pipeline for Hindi-English audio: ASR, Gemini-based semantic correction, idempotent retries, staged batch execution.
 
 > Also: [AI-Launcher](https://github.com/BhupendraSharma-eng/AI-Launcher) (30+ tools, persistent memory, Claude/Gemini/OpenAI/Ollama) — the predecessor that morphed into morphy. And [Hindi Video Module Analyzer](https://github.com/BhupendraSharma-eng/hindi-video-module-analyzer) for educational video breakdowns.
