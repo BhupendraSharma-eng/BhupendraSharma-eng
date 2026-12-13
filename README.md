@@ -6,11 +6,36 @@
 
 ## What I do
 
-I build systems where AI agents do real work — tool-calling, memory, multi-provider orchestration — and the pipelines and infrastructure underneath that make them dependable.
+I build systems where AI agents do real work — tool-calling, memory, multi-provider orchestration — and the pipelines and infra underneath that make them dependable.
 
-What pulls me in is reliability: how agents fail, and what it takes to make them work in the real world rather than in a demo.
+Right now that's two flagships:
+- **morphy** — an Android home screen with no icon grid. You say what you want, an AI agent does it, drawing native UI when it needs to show you something.
+- **scout ROM bring-up** — LineageOS for Motorola Edge 60 Fusion (scout), from device tree to bootable build.
 
-I work across agent architectures, MCP servers, LLM-driven media pipelines, and production automation — with an emphasis on end-to-end systems rather than isolated scripts.
+What pulls me in is reliability: how agents fail, how ROMs fail to boot, and what it takes to make them work in the real world, not just in a demo.
+
+---
+
+## Featured builds
+
+### 1. [morphy](https://github.com/BhupendraSharma-eng/morphy) — say it, done
+An Android home screen with no icon grid: an AI agent that draws native UI, operates apps, screens urgent messages and handles replies.
+- Kotlin · Jetpack Compose · Material 3 Expressive
+- Agent-drawn UI (`render_ui`), ask-with-UI (`ask_user`), operator mode via AccessibilityService, auto-replies, emergency triage, activity log
+- Two brains like people think: fast decision model for triage + LLM for conversation and planning
+
+### 2. [scout LineageOS bring-up](https://github.com/motorola-scout/android_scout_lineage_bringup) — Moto Edge 60 Fusion custom ROM
+LineageOS 23.2 / 24.0 (Android 16/17) bring-up for Motorola Edge 60 Fusion (`scout`, XT2503, MediaTek Dimensity 7400 / mt6878) on stock firmware `A17VCH.41-15`.
+- Device tree, vendor blobs, kernel workflow, local manifests, patch series, build scripts, install guide
+- Org: [motorola-scout](https://github.com/motorola-scout) — device + kernel + proprietary vendor + frameworks/base + Launcher3 forks
+
+### 3. [AE-MCP](https://github.com/BhupendraSharma-eng/AE-MCP) — After Effects, minus the clicking
+A model-agnostic Model Context Protocol server exposing 90+ tools for After Effects automation, separating agent reasoning from application execution.
+
+### 4. [Hinglish Subtitle Pipeline](https://github.com/BhupendraSharma-eng/hinglish-subtitle-pipeline) — code-mixed audio to karaoke subs
+Fault-tolerant pipeline for Hindi-English audio: ASR, Gemini-based semantic correction, idempotent retries, staged batch execution.
+
+> Also: [AI-Launcher](https://github.com/BhupendraSharma-eng/AI-Launcher) (30+ tools, persistent memory, Claude/Gemini/OpenAI/Ollama) — the predecessor that morphed into morphy. And [Hindi Video Module Analyzer](https://github.com/BhupendraSharma-eng/hindi-video-module-analyzer) for educational video breakdowns.
 
 ---
 
@@ -18,30 +43,20 @@ I work across agent architectures, MCP servers, LLM-driven media pipelines, and 
 
 I don't start with code. I start with system design.
 
-Before implementation, I map the moving parts, understand the limits of each component, and design around how they behave under real production load — provider outages, malformed inputs, retries, concurrency.
+Before implementation, I map the moving parts and design around how they behave under real load — provider outages, malformed inputs, retries, concurrency, failed boots.
 
-That's why my projects ship with schema-validated stages, fault-tolerant batch execution, and bounded API concurrency rather than happy-path glue code.
-
----
-
-## Selected Projects
-
-- [AI Launcher](https://github.com/BhupendraSharma-eng/AI-Launcher) — An Android launcher where an AI agent lives at the command line: 30+ autonomous tools, persistent cross-session memory, history compaction, and multi-provider LLM orchestration (Claude, Gemini, OpenAI, Ollama). Not a chatbot wrapper — an OS shell with a brain.
-
-- [AE-MCP](https://github.com/BhupendraSharma-eng/AE-MCP) — A model-agnostic Model Context Protocol server exposing 90+ tools for After Effects automation, separating agent reasoning from application execution.
-
-- [Hinglish Subtitle Pipeline](https://github.com/BhupendraSharma-eng/hinglish-subtitle-pipeline) — A fault-tolerant subtitle pipeline for code-mixed Hindi-English audio: ASR, Gemini-based semantic correction, idempotent retries, and staged batch execution.
-
-- [Hindi Video Module Analyzer](https://github.com/BhupendraSharma-eng/hindi-video-module-analyzer) — An AI-powered educational video analysis system for module detection, visual cue generation, and voiceover creation using Deepgram, Gemini, and ElevenLabs.
+That's why my projects ship with schema-validated stages, fault-tolerant batch execution, and bounded concurrency rather than happy-path glue code.
 
 ---
 
 ## Under the abstraction
 
-I'm a systems person at heart. I run a Proxmox homelab with VFIO GPU passthrough, maintain a [Hackintosh EFI config](https://github.com/BhupendraSharma-eng/EFI-OpenCore-Macmini7-1), and live in the terminal.
+I'm a systems person. I run a Proxmox homelab with VFIO GPU passthrough, maintain a [Hackintosh EFI](https://github.com/BhupendraSharma-eng/EFI-OpenCore-Macmini7-1), and live in the terminal.
 
-Currently going deeper into **Kubernetes, Go, and GPU infrastructure** — the layer where AI systems meet real hardware.
+Currently going deeper into **Kubernetes, Go, and GPU infrastructure** — where AI systems meet real hardware.
 
 ---
 
 *Based in Bhopal, India · BCA (AI specialization), class of 2028 · Open to roles in agentic AI, AI infrastructure, and platform engineering.*
+
+*GitHub: [@BhupendraSharma-eng](https://github.com/BhupendraSharma-eng) · LinkedIn: [bhupendra-sharma-ai](https://www.linkedin.com/in/bhupendra-sharma-ai/)*
