@@ -57,6 +57,6 @@ Currently going deeper into **Kubernetes, Go, and GPU infrastructure** — where
 
 ---
 
-*Based in Bhopal, India · BCA (AI specialization), class of 2028 · Open to roles in agentic AI, AI infrastructure, and platform engineering.*
+*Based in Bhopal, India · BCA (AI specialization), class of 2028.*
 
 *GitHub: [@BhupendraSharma-eng](https://github.com/BhupendraSharma-eng) · LinkedIn: [bhupendra-sharma-ai](https://www.linkedin.com/in/bhupendra-sharma-ai/)*
